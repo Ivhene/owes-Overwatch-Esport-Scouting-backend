@@ -18,6 +18,8 @@ namespace backend.Enums
         [EnumMember(Value = "Korea")]
         Korea,
         [EnumMember(Value = "Pacific")]
-        Pacific
+        Pacific,
+        [EnumMember(Value = "China")]
+        China
     }
 }

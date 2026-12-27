@@ -31,5 +31,13 @@ namespace backend.Tests.DTOs
 
             Assert.Contains("\"ratings\":\"s\"", json);
         }
+
+        [Fact]
+        public void ChinaRegion_SerializesAsChina()
+        {
+            string json = JsonSerializer.Serialize(Regions.China, ApiOptions);
+
+            Assert.Equal("\"china\"", json);
+        }
     }
 }
